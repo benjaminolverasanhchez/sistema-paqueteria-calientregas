@@ -1,0 +1,38 @@
+
+INSTRUCTIVO PARA EJECUTAR EL PROYECTO EN VISUAL STUDIO CODE
+
+1. Abrir Visual Studio Code.
+2. Seleccionar "Archivo" > "Abrir carpeta..." y abrir la carpeta del proyecto.
+3. Asegúrate de tener instalado Python.
+4. Abrir una terminal integrada en Visual Studio Code (Ctrl + ñ).
+5. Instalar las librerías necesarias ejecutando el siguiente comando:
+   pip install Pillow mysql-connector-python tkcalendar
+
+6. Instalar XAMPP y ejecutar el servidor MySQL.
+7. Importar la base de datos llamada "lp" usando phpMyAdmin (se encuentra en la carpeta del proyecto como archivo .sql).
+8. Ir al archivo llamado Login.py y ejecutarlo para iniciar el sistema.
+
+ALTERNATIVA DE EJECUCIÓN:
+También puedes ir a la carpeta llamada "dist" (generada al compilar el proyecto con pyinstaller) y hacer doble clic en el archivo llamado "Login.exe" para ejecutar el sistema sin usar Visual Studio Code.
+* Aún necesitas tener XAMPP ejecutado y la base de datos "lp" importada.
+
+LIBRERÍAS NECESARIAS:
+
+1. tkinter (preinstalada con Python en Windows, en Linux puedes instalarla con: sudo apt-get install python3-tk)
+2. Pillow
+3. mysql-connector-python
+4. tkcalendar
+
+Comando único para instalar todas las librerías necesarias:
+
+pip install Pillow mysql-connector-python tkcalendar
+
+También puedes crear un archivo requirements.txt con este contenido:
+
+Pillow
+mysql-connector-python
+tkcalendar
+
+Y luego ejecutar:
+
+pip install -r requirements.txt

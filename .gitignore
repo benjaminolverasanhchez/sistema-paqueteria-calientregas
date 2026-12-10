@@ -1,0 +1,17 @@
+﻿# Carpetas de compilación y ejecutables (PyInstaller)
+/dist/
+/build/
+*.spec
+
+# Caché y entornos virtuales de Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Archivos temporales de VS Code / Code Runner
+tempCodeRunnerFile.py
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
